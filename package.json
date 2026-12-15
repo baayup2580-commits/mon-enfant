@@ -1,0 +1,9 @@
+{
+  "name": "mon-enfant",
+  "version": "1.0.0",
+  "description": "Page de vente du livre Pourquoi mon enfant agit-il ainsi ?",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  }
+}
